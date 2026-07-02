@@ -12,7 +12,7 @@ Senior React Native Developer with 10+ years of JavaScript/TypeScript experience
 - Expo
 - Reanimated
 - NativeWind
-- Tailwing
+- Tailwind
 - Jest
 - React Testing Library
 - Firebase
